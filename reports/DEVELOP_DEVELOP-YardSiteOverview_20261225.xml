@@ -1,0 +1,1289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="10" failures="1" errors="1" skipped="0">
+  <testsuite timestamp="2026-12-25T18:16:50" time="191.72" tests="3" failures="0" errors="0" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="Site Overview Tests"/>
+      <property name="capabilities" value="chrome.159_0_8154_59.windows"/>
+      <property name="file" value="file:///D:/a/1/s/test/specs/HTR/site-overview.spec.js"/>
+    </properties>
+    <testcase classname="chrome.159_0_8154_59.windows.Site_Overview_Tests" name="Prereq ItemType POOL 004 equipment multipart should have SEND TO NEXT CONTRACT true" time="0.298">
+      <system-out><![CDATA[
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+]]></system-out>
+    </testcase>
+    <testcase classname="chrome.159_0_8154_59.windows.Site_Overview_Tests" name="Prereq ItemType RU 001 equipment should have SEND TO NEXT CONTRACT true" time="0.118">
+      <system-out><![CDATA[
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+]]></system-out>
+    </testcase>
+    <testcase classname="chrome.159_0_8154_59.windows.Site_Overview_Tests" name="Prereq ItemType MAT 002 material should have SEND TO NEXT CONTRACT true" time="0.1">
+      <system-out><![CDATA[
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+]]></system-out>
+    </testcase>
+  </testsuite>
+  <testsuite timestamp="2026-12-25T18:17:45" time="136.357" tests="7" failures="1" errors="1" skipped="0">
+    <properties>
+      <property name="specId" value="0"/>
+      <property name="suiteName" value="TC: 204105 - Central Container: Site Overview - Send to next contract operation &amp; conflict check"/>
+      <property name="capabilities" value="chrome.159_0_8154_59.windows"/>
+      <property name="file" value="file:///D:/a/1/s/test/specs/HTR/site-overview.spec.js"/>
+    </properties>
+    <testcase classname="chrome.159_0_8154_59.windows.Site_Overview_Tests.TC:_204105_-_Central_Container:_Site_Overview_-_Send_to_next_contract_operation_&amp;_conflict_check" name="Prereq Should log the used variables maintained central container values are reused missing ones are created with API" time="0.003">
+      <system-out><![CDATA[
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+]]></system-out>
+    </testcase>
+    <testcase classname="chrome.159_0_8154_59.windows.Site_Overview_Tests.TC:_204105_-_Central_Container:_Site_Overview_-_Send_to_next_contract_operation_&amp;_conflict_check" name="Prereq Should re anchor the dates on the central container data the provide RECEIPT DATE of contract 1 the start of contract 2 keeping every original difference" time="0.683">
+      <system-out><![CDATA[
+RESULT: {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+]]></system-out>
+    </testcase>
+    <testcase classname="chrome.159_0_8154_59.windows.Site_Overview_Tests.TC:_204105_-_Central_Container:_Site_Overview_-_Send_to_next_contract_operation_&amp;_conflict_check" name="Prereq Should create 2 equipments 1 equipment multipart 1 material available from today 2 stock increase them on yard 117 only if not in central container" time="0.002">
+      <system-out><![CDATA[
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+]]></system-out>
+    </testcase>
+    <testcase classname="chrome.159_0_8154_59.windows.Site_Overview_Tests.TC:_204105_-_Central_Container:_Site_Overview_-_Send_to_next_contract_operation_&amp;_conflict_check" name="Prereq Should create contract 1 today 2 2 months with all 4 RUs as items eq2 only 2d 1d provide them with API only if not in central container" time="0.001">
+      <system-out><![CDATA[
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+]]></system-out>
+    </testcase>
+    <testcase classname="chrome.159_0_8154_59.windows.Site_Overview_Tests.TC:_204105_-_Central_Container:_Site_Overview_-_Send_to_next_contract_operation_&amp;_conflict_check" name="Prereq Should create contract 2 today 3 3 months with ONLY equipment 2 as item 3d 15d NOT provided with API only if not in central container" time="0.001">
+      <system-out><![CDATA[
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+]]></system-out>
+    </testcase>
+    <testcase classname="chrome.159_0_8154_59.windows.Site_Overview_Tests.TC:_204105_-_Central_Container:_Site_Overview_-_Send_to_next_contract_operation_&amp;_conflict_check" name="Should open Site Overview search our site open the On Site section select all 4 RUs set the target contract execution date and verify the equipment 2 date conflict" time="80.559">
+      <system-out><![CDATA[
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//button[.//bdi[text()='Close' or text()='OK' or text()='Cancel'] or @title='Close']"}
+RESULT: {}
+RESULT: {}
+RESULT: {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//button[.//bdi[text()='Close' or text()='OK' or text()='Cancel'] or @title='Close']"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"css selector","value":"#shell-header-logo"}
+RESULT: {"using":"css selector","value":"#shell-header-logo"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"#shell-header-logo"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"css selector","value":"#shell-header-logo"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.732/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+RESULT: {}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//span[text()='Error']"}
+RESULT: {"using":"xpath","value":"//span[text()='Error']"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/async - {"script":"<script> [21 bytes]","args":[{"selector":{"controlType":"sap.m.GenericTile","properties":{"header":"Site Overview"}},"wdio_ui5_key":"sapm.GenericTile{\"header\":\"Site Overview\"}"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"selector":{"controlType":"sap.m.GenericTile","properties":{"header":"Site Overview"}},"wdio_ui5_key":"sapm.GenericTile{\"header\":\"Site Overview\"}"}]}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/async - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"},"getProperty",["header"]]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"},"getProperty",["header"]]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/async - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"},"getVisible",[]]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"},"getVisible",[]]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[]}
+RESULT: {"script":"<script> [19 bytes]","args":[]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//*[@id=\"__tile114\"]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"//*[@id=\"__tile114\"]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+RESULT: {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//*[@id=\"__tile114\"]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"//*[@id=\"__tile114\"]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1177/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1342","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1342"}]}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1342","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1342"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1342","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1342"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1342","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1342"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapUiLocalBusyIndicatorAnimStandard,\n            .sapMBusyIndicator,\n            .sapUiBusy,\n            #sap-ui-blocklayer-popup\n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//span[text()='Error']"}
+RESULT: {"using":"xpath","value":"//span[text()='Error']"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//input[contains(@id,\"masterSiteInventory--smartFilterBar-btnBasicSearch-I\")]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//input[contains(@id,\"masterSiteInventory--smartFilterBar-btnBasicSearch-I\")]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//input[contains(@id,\"masterSiteInventory--smartFilterBar-btnBasicSearch-I\")]"}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//input[contains(@id,\"masterSiteInventory--smartFilterBar-btnBasicSearch-I\")]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335/enabled - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---masterSiteInventory--customSitesTable-listUl\"]//tbody/tr"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---masterSiteInventory--customSitesTable-listUl\"]//tbody/tr"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//input[contains(@id,\"masterSiteInventory--smartFilterBar-btnBasicSearch-I\")]"}
+RESULT: {"using":"xpath","value":"//input[contains(@id,\"masterSiteInventory--smartFilterBar-btnBasicSearch-I\")]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//input[contains(@id,\"masterSiteInventory--smartFilterBar-btnBasicSearch-I\")]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"//input[contains(@id,\"masterSiteInventory--smartFilterBar-btnBasicSearch-I\")]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335/clear - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1335/value - {"text":"2015"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"text":"2015"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/actions - {"actions":[{"id":"action1","type":"key","parameters":{},"actions":[{"type":"keyDown","value":""},{"type":"pause","duration":10},{"type":"keyUp","value":""}]}]}
+RESULT: {"actions":[{"id":"action1","type":"key","parameters":{},"actions":[{"type":"keyDown","value":""},{"type":"pause","duration":10},{"type":"keyUp","value":""}]}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---masterSiteInventory--customSitesTable-listUl\"]//tbody/tr"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---masterSiteInventory--customSitesTable-listUl\"]//tbody/tr"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---masterSiteInventory--customSitesTable-listUl\"]//tbody/tr"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---masterSiteInventory--customSitesTable-listUl\"]//tbody/tr"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---masterSiteInventory--customSitesTable-listUl\"]//tbody/tr"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---masterSiteInventory--customSitesTable-listUl\"]//tbody/tr"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1405/elements - {"using":"css selector","value":"td"}
+RESULT: {"using":"css selector","value":"td"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1508/text - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//span[contains(@id, \"imgNav-inner\")])[1]"}
+RESULT: {"using":"xpath","value":"(//span[contains(@id, \"imgNav-inner\")])[1]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"(//span[contains(@id, \"imgNav-inner\")])[1]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"(//span[contains(@id, \"imgNav-inner\")])[1]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1505/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//button[@data-kt=\"onSiteTriggerActionContractToContractToggleButton\"]"}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//button[@data-kt=\"onSiteTriggerActionContractToContractToggleButton\"]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//button[@data-kt=\"onSiteTriggerActionContractToContractToggleButton\"]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//button[@data-kt=\"onSiteTriggerActionContractToContractToggleButton\"]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapMBusyIndicator\n            \n        "}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapMBusyIndicator\n            \n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1899/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1900/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1901/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1902/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1903/text - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[5]/td[2]/div/div"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[5]/td[2]/div/div"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"},{"block":"center","inline":"nearest"}]}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"},{"block":"center","inline":"nearest"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[5]/td[2]/div/div"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[5]/td[2]/div/div"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1911/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1904/text - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[6]/td[2]/div/div"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[6]/td[2]/div/div"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"},{"block":"center","inline":"nearest"}]}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"},{"block":"center","inline":"nearest"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[6]/td[2]/div/div"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[6]/td[2]/div/div"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1913/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1905/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1906/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1907/text - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[9]/td[2]/div/div"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[9]/td[2]/div/div"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"},{"block":"center","inline":"nearest"}]}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"},{"block":"center","inline":"nearest"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[9]/td[2]/div/div"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[9]/td[2]/div/div"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1914/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1908/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1909/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1910/text - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[12]/td[2]/div/div"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[12]/td[2]/div/div"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"},{"block":"center","inline":"nearest"}]}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"},{"block":"center","inline":"nearest"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[12]/td[2]/div/div"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--smartSiteHoItemsTable-listUl\"]//tbody/tr[12]/td[2]/div/div"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1915/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//button[@data-kt=\"onSiteTriggerActionContractToContractToggleButton\"]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//button[@data-kt=\"onSiteTriggerActionContractToContractToggleButton\"]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1612/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapMBusyIndicator\n            \n        "}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapMBusyIndicator\n            \n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//span[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-vhi\"]"}
+RESULT: {"using":"xpath","value":"//span[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-vhi\"]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//span[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-vhi\"]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//span[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-vhi\"]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1937/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//input[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-valueHelpDialog-smartFilterBar-btnBasicSearch-I\"]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"//input[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-valueHelpDialog-smartFilterBar-btnBasicSearch-I\"]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943"}]}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//input[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-valueHelpDialog-smartFilterBar-btnBasicSearch-I\"]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//input[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-valueHelpDialog-smartFilterBar-btnBasicSearch-I\"]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943/clear - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1943/value - {"text":"21160"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"text":"21160"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/actions - {"actions":[{"id":"action2","type":"key","parameters":{},"actions":[{"type":"keyDown","value":""},{"type":"pause","duration":10},{"type":"keyUp","value":""}]}]}
+RESULT: {"actions":[{"id":"action2","type":"key","parameters":{},"actions":[{"type":"keyDown","value":""},{"type":"pause","duration":10},{"type":"keyUp","value":""}]}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-valueHelpDialog-innerTable-table\"]//tbody//tr//td[1]//span[contains(text(),\"21160\")]"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-valueHelpDialog-innerTable-table\"]//tbody//tr//td[1]//span[contains(text(),\"21160\")]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-valueHelpDialog-innerTable-table\"]//tbody//tr//td[1]//span[contains(text(),\"21160\")]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractTargetContractSi-valueHelpDialog-innerTable-table\"]//tbody//tr//td[1]//span[contains(text(),\"21160\")]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1993/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapMBusyIndicator\n            \n        "}
+RESULT: {"using":"css selector","value":"\n            .sapUiLocalBusyIndicator,\n            .sapUiLocalBusyIndicatorAnimation,\n            .sapMBusyIndicator\n            \n        "}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//input[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractExecutionDate\" or contains(@id,\"sendToNextContractExecutionDate\")]"}
+RESULT: {"using":"xpath","value":"//input[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractExecutionDate\" or contains(@id,\"sendToNextContractExecutionDate\")]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//input[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractExecutionDate\" or contains(@id,\"sendToNextContractExecutionDate\")]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//input[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractExecutionDate\" or contains(@id,\"sendToNextContractExecutionDate\")]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929/clear - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1929/value - {"text":"12/13/26"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"text":"12/13/26"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/actions - {"actions":[{"id":"action3","type":"key","parameters":{},"actions":[{"type":"keyDown","value":""},{"type":"pause","duration":10},{"type":"keyUp","value":""}]}]}
+RESULT: {"actions":[{"id":"action3","type":"key","parameters":{},"actions":[{"type":"keyDown","value":""},{"type":"pause","duration":10},{"type":"keyUp","value":""}]}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//tbody/tr"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//tbody/tr"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.1999/text - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//tbody/tr"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//tbody/tr"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2130/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2131/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2046/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2067/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2069/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2089/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2091/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2112/text - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[self::span or self::td][contains(translate(normalize-space(.), \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", \"abcdefghijklmnopqrstuvwxyz\"), \"100036\")]/ancestor::tr[1]"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[self::span or self::td][contains(translate(normalize-space(.), \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", \"abcdefghijklmnopqrstuvwxyz\"), \"100036\")]/ancestor::tr[1]"}
+RESULT: undefined
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2046/text - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[contains(@id,\"100036\")]//*[contains(@class,\"sapMObjStatusLink\") or contains(@class,\"sapMObjStatusText\")][contains(normalize-space(.),\"Conflicts\")]"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[contains(@id,\"100036\")]//*[contains(@class,\"sapMObjStatusLink\") or contains(@class,\"sapMObjStatusText\")][contains(normalize-space(.),\"Conflicts\")]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[contains(@id,\"100036\")]//*[contains(@class,\"sapMObjStatusLink\") or contains(@class,\"sapMObjStatusText\")][contains(normalize-space(.),\"Conflicts\")]"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[contains(@id,\"100036\")]//*[contains(@class,\"sapMObjStatusLink\") or contains(@class,\"sapMObjStatusText\")][contains(normalize-space(.),\"Conflicts\")]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[contains(@class,\"sapMObjStatusLink\") or contains(@class,\"sapMObjStatusText\")][contains(normalize-space(.),\"Conflicts\")]"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[contains(@class,\"sapMObjStatusLink\") or contains(@class,\"sapMObjStatusText\")][contains(normalize-space(.),\"Conflicts\")]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[contains(@class,\"sapMObjStatusLink\") or contains(@class,\"sapMObjStatusText\")][contains(normalize-space(.),\"Conflicts\")]"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[contains(@class,\"sapMObjStatusLink\") or contains(@class,\"sapMObjStatusText\")][contains(normalize-space(.),\"Conflicts\")]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2132/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+]]></system-out>
+    </testcase>
+    <testcase classname="chrome.159_0_8154_59.windows.Site_Overview_Tests.TC:_204105_-_Central_Container:_Site_Overview_-_Send_to_next_contract_operation_&amp;_conflict_check" name="Should remove the conflicting row execute the send to next contract verify the mass create handovers popup" time="55.081">
+      <failure/>
+      <error message="element (&quot;(//div[contains(@class,&quot;sapMDialog&quot;) and .//h1//span[normalize-space(.)=&quot;Information&quot;]]//footer//button[.//bdi[normalize-space(text())=&quot;OK&quot;]])[last()]&quot;) still not clickable after 20000ms [SmartWait: a further 20000ms grace did not help]"/>
+      <system-out><![CDATA[
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[self::span or self::td][contains(translate(normalize-space(.), \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", \"abcdefghijklmnopqrstuvwxyz\"), \"100036\")]/ancestor::tr[1]//button[@aria-label=\"Delete\"]"}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[self::span or self::td][contains(translate(normalize-space(.), \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", \"abcdefghijklmnopqrstuvwxyz\"), \"100036\")]/ancestor::tr[1]//button[@aria-label=\"Delete\"]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[self::span or self::td][contains(translate(normalize-space(.), \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", \"abcdefghijklmnopqrstuvwxyz\"), \"100036\")]/ancestor::tr[1]//button[@aria-label=\"Delete\"]"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[self::span or self::td][contains(translate(normalize-space(.), \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", \"abcdefghijklmnopqrstuvwxyz\"), \"100036\")]/ancestor::tr[1]//button[@aria-label=\"Delete\"]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"},{"block":"center","inline":"nearest"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"},{"block":"center","inline":"nearest"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[self::span or self::td][contains(translate(normalize-space(.), \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", \"abcdefghijklmnopqrstuvwxyz\"), \"100036\")]/ancestor::tr[1]//button[@aria-label=\"Delete\"]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//*[self::span or self::td][contains(translate(normalize-space(.), \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", \"abcdefghijklmnopqrstuvwxyz\"), \"100036\")]/ancestor::tr[1]//button[@aria-label=\"Delete\"]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2134/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//tbody/tr"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//tbody/tr"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2155/text - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2156/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2157/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2158/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2159/text - {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2160/text - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//tbody/tr"}
+RESULT: {"using":"xpath","value":"//table[@id=\"application-siteinventory-display-component---detailSiteInventory--sendToNextContractItemsTable-listUl\"]//tbody/tr"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//button[@data-kt=\"saveButton\"]"}
+RESULT: {"using":"xpath","value":"//button[@data-kt=\"saveButton\"]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [22 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"},"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"//button[@data-kt=\"saveButton\"]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"//button[@data-kt=\"saveButton\"]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [19 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element/f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2162/click - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [20 bytes]","args":[]}
+RESULT: {"script":"<script> [20 bytes]","args":[]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//h1//span[normalize-space(.)=\"Information\"]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"//h1//span[normalize-space(.)=\"Information\"]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2293","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2293"}]}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2293","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2293"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"//*[contains(normalize-space(.),\"Mass Create Handovers process was executed with success!\")]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"//*[contains(normalize-space(.),\"Mass Create Handovers process was executed with success!\")]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2294","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2294"}]}
+RESULT: {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2294","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2294"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2294","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2294"}]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"script":"<script> [21 bytes]","args":[{"element-6066-11e4-a52e-4f735466cecf":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2294","ELEMENT":"f.DF74E49EED23D981593E213E63582B18.d.9B861AADC2DB5B0974CB4D864D6B4564.e.2294"}]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[null,"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+RESULT: {"script":"<script> [22 bytes]","args":[null,"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/elements - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [22 bytes]","args":[null,"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+RESULT: {}
+RESULT: {"script":"<script> [22 bytes]","args":[null,"^(error|warning)\\b","^Update authorization \\|.*in progress","billingPeriodAlreadyClosed|ConfirmCorrectionOrRefundNextBillingRun","\\?(?:\\s|$)|\\b(?:do you (?:really )?want to|are you sure|would you like to|shall we|please confirm)\\b"]}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+RESULT: {}
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/element - {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: {"using":"xpath","value":"(//div[contains(@class,\"sapMDialog\") and .//h1//span[normalize-space(.)=\"Information\"]]//footer//button[.//bdi[normalize-space(text())=\"OK\"]])[last()]"}
+RESULT: undefined
+COMMAND: POST /session/8e331bd2ad654d5c7541348bbb0a5590/execute/sync - {"script":"<script> [21 bytes]","args":[]}
+RESULT: {"script":"<script> [21 bytes]","args":[]}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/url - {}
+RESULT: {}
+RESULT: {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+COMMAND: GET /session/8e331bd2ad654d5c7541348bbb0a5590/screenshot - {}
+]]></system-out>
+      <system-err><![CDATA[
+Error: element ("(//div[contains(@class,"sapMDialog") and .//h1//span[normalize-space(.)="Information"]]//footer//button[.//bdi[normalize-space(text())="OK"]])[last()]") still not clickable after 20000ms [SmartWait: a further 20000ms grace did not help]
+    at async Element.<anonymous> (D:\a\1\s\wdio.conf.js:1424:20)
+    at async Context.<anonymous> (D:\a\1\s\test\specs\HTR\site-overview.spec.js:784:13)
+]]></system-err>
+    </testcase>
+  </testsuite>
+</testsuites>
